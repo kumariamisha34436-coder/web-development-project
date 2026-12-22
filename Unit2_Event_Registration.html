@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Event Registration - TechSpark 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f9;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 550px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 25px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1a4d8f;
+            margin-bottom: 5px;
+        }
+        p.description {
+            color: #555;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 9px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .radio-group label,
+        .checkbox-group label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 12px;
+        }
+        .buttons {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        button[type="submit"] {
+            background-color: #1a4d8f;
+            color: #fff;
+        }
+        button[type="reset"] {
+            background-color: #e0e0e0;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>TechSpark 2026 &mdash; Event Registration</h1>
+        <p class="description">
+            Join the annual technical festival at Rungta International Skills University, Bhilai! 
+            Compete in coding challenges, hackathons, web design contests, and AI quizzes.
+        </p>
+
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="name">Participant Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="example@rungta.ac.in" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Event Category:</label>
+                <select id="category" name="category" required>
+                    <option value="">-- Select a Category --</option>
+                    <option value="hackathon">24-Hour Hackathon</option>
+                    <option value="web-design">Web Design Challenge</option>
+                    <option value="python-coding">Python Coding Contest</option>
+                    <option value="ai-quiz">AI &amp; Tech Quiz</option>
+                </select>
+            </div>
+
+            <div class="form-group radio-group">
+                <label>Participation Mode:</label><br>
+                <input type="radio" id="solo" name="mode" value="solo" required>
+                <label for="solo">Solo</label>
+                <input type="radio" id="team" name="mode" value="team">
+                <label for="team">Team (2&ndash;4 members)</label>
+            </div>
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I accept the event terms and conditions.</label>
+            </div>
+
+            <div class="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
